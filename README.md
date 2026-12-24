@@ -20,4 +20,4 @@ Supports Customizer-format atlas skins. sprite skins that are not supported are 
 # Skin removal
 - To have a skin removed, message **skyliner51** on Discord or contact via email **uburry@proton.me**. Include the skin's name, the author name shown in the Library, and why it should be removed.
 # misc
-- github repo  
+- github repo https://github.com/uburry/Skin-List
