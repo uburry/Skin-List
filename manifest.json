@@ -1,7 +1,7 @@
 {
   "name": "SkinList",
-  "version_number": "1.1.0",
+  "version_number": "1.4.1",
   "website_url": "",
-  "description": "Skin List button on the main menu: import Hornet skins in game, and publish or download them from an online library.",
+  "description": "Hornet skin manager on the main and pause menus: import skins in game, and publish or download them from an online library. Controller supported.",
   "dependencies": ["silksong_modding-BepInExPack_Silksong-1.0.3"]
 }
