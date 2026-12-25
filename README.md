@@ -12,7 +12,7 @@ you can open the skin list menu from the pause menu and main menu
 Supports Customizer-format atlas skins. sprite skins that are not supported are Menu images, HUD textures, cutscenes and Patchwork/Stitchwork.
 **Disable other skin mods while using this one**.
 
-- Only publish art you made or have permission to share. To have a skin removed, contact the mod author.
+- Only publish art you made or have permission to share. 
 
 # CREDITS!
 - the wonderfull amazing and all best **uburry** (aka me!) 
